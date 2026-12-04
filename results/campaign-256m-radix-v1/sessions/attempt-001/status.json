@@ -1,0 +1,16 @@
+{
+  "artifact_sha256": {
+    "environment.json": "474eb97a9d97ad20d35986cef3bac2a32c334d5f5473c8bb7481e8587beae086",
+    "ping/environment.jsonl": "5e77c6cee08becec82ac043c4d9633ceb8a106584dd89e1f916213b7f5829eb3",
+    "ping/preflight.json": "2930c4cc0d54c34306e2be326f84cc6495b506b17ff6c11a40cbccd3e1403d1e",
+    "ping/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ping/stdout.txt": "1792c4e4e5f4b31e2c1f33f438090cff218709deb29dec1b5e7a1a7376af6b09"
+  },
+  "finished_utc": "2026-12-04T20:17:02.459853+00:00",
+  "max_minutes_soft_start_limit": 30,
+  "max_runs": 2,
+  "reason": "pre-lot ping failed; see results/campaign-256m-radix-v1/sessions/attempt-001/ping",
+  "started_utc": "2026-12-04T20:16:57.370182+00:00",
+  "status": "failed",
+  "timeout_per_process": 1800
+}
