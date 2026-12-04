@@ -1,0 +1,33 @@
+{
+  "available_kib_before": 3516504,
+  "b0_reference_status": "build/manual/perfil-b0-completo-pq8n44d2/status.json",
+  "command": [
+    "/usr/bin/time",
+    "-f",
+    "wall_seconds=%e\nmax_rss_kib=%M\nuser_seconds=%U\nsystem_seconds=%S\nexit_status=%x",
+    "-o",
+    "/home/rasp/proyectos/Memory-Management-/build/manual/perfil-secuencial-cache-m2juzi6y/resources.txt",
+    "./build/client",
+    "--backend",
+    "synthetic",
+    "--baseline",
+    "none",
+    "--pattern",
+    "sequential",
+    "--seed",
+    "42",
+    "--block-size",
+    "4096",
+    "--cache-size",
+    "134217728",
+    "--working-set",
+    "268435456",
+    "--accesses",
+    "67108864",
+    "--metrics",
+    "on"
+  ],
+  "full_per_access_csv": false,
+  "purpose": "resource_profile_not_campaign_result",
+  "timeout_seconds": 1200
+}

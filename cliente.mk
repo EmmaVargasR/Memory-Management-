@@ -242,3 +242,8 @@ test-plan:
 test: test-batch
 test-batch:
 	python3 tests/test_batch_runner.py
+
+.PHONY: test-final-plan
+test: test-final-plan
+test-final-plan:
+	python3 tests/test_final_plan.py

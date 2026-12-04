@@ -1,0 +1,47 @@
+{
+  "resources": {
+    "estimated_peak_main_bytes": 2902458368,
+    "estimated_peak_b0_bytes": 3053453312,
+    "assumptions": "ARM64 24-byte samples; 8*N explicit sort plus assumed 8*N libc temporary; 64 MiB allowance.",
+    "warning": "Planning estimate, not a bound. Profile full sequential main and B0 on Pi before enabling either.",
+    "execution": "one child at a time; no swapping accepted; monitor system pswpin/pswpout and RSS",
+    "csv": "No full per-access CSV for final runs; no disabling metrics or subsampling latencies."
+  },
+  "time": {
+    "kind": "remote_service_scenario_only_not_total_campaign_time",
+    "random_assumption": "all random requests miss; actual miss counts may be smaller",
+    "sequential_assumption": "every block visit misses for two full passes with C<W",
+    "per_miss_model": "initial effective minimum-operation mean + B/initial received bandwidth",
+    "excludes": [
+      "SD runs",
+      "B0",
+      "generator and hit processing",
+      "sorting and setup",
+      "network drift",
+      "monitoring",
+      "retries",
+      "calibration time"
+    ],
+    "time_upper_bound": false,
+    "deadline_guarantee": false,
+    "by_pattern": {
+      "zipf": {
+        "runs": 120,
+        "accesses": 10444800,
+        "modeled_backend_seconds": 49888.42992906863
+      },
+      "sequential": {
+        "runs": 120,
+        "accesses": 8053063680,
+        "modeled_backend_seconds": 24944.2149645343
+      },
+      "uniform": {
+        "runs": 120,
+        "accesses": 10444800,
+        "modeled_backend_seconds": 49888.42992906863
+      }
+    },
+    "modeled_remote_backend_hours": 34.64474300629766,
+    "sd_duration": "not estimated: one 4-KiB pilot cannot characterize all blocks/patterns"
+  }
+}
