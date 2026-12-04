@@ -1,0 +1,32 @@
+{
+  "available_kib_before": 3515136,
+  "command": [
+    "/usr/bin/time",
+    "-f",
+    "wall_seconds=%e\nmax_rss_kib=%M\nuser_seconds=%U\nsystem_seconds=%S\nexit_status=%x",
+    "-o",
+    "/home/rasp/proyectos/Memory-Management-/build/manual/perfil-b0-completo-pq8n44d2/resources.txt",
+    "./build/client",
+    "--backend",
+    "synthetic",
+    "--baseline",
+    "b0",
+    "--pattern",
+    "sequential",
+    "--seed",
+    "42",
+    "--block-size",
+    "4096",
+    "--cache-size",
+    "268435456",
+    "--working-set",
+    "268435456",
+    "--accesses",
+    "67108864",
+    "--metrics",
+    "on"
+  ],
+  "full_per_access_csv": false,
+  "purpose": "resource_profile_not_campaign_result",
+  "timeout_seconds": 1200
+}
