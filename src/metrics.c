@@ -50,10 +50,44 @@ static int selected(const latency_sample_t *sample, latency_group_t group)
            ((group == LATENCY_MISS || group == LATENCY_BACKEND) && !sample->was_hit);
 }
 
-static int compare_ns(const void *first, const void *second)
+/* Exact integer order statistic, in place. A byte-wise radix selection uses
+ * fixed stack storage instead of a library sort's potentially N-sized buffer.
+ * Each independent call preserves the complete multiset of input values.
+ * rank is zero-based; count is positive and rank < count (internal callers).
+ */
+static uint64_t select_rank(uint64_t *values, size_t count, size_t rank,
+                            uint64_t minimum, uint64_t maximum)
 {
-    uint64_t a = *(const uint64_t *)first, b = *(const uint64_t *)second;
-    return (a > b) - (a < b);
+    if (minimum == maximum)
+        return minimum;
+    unsigned shift = 0;
+    for (uint64_t different = minimum ^ maximum; different > UINT64_C(255); different >>= 8)
+        shift += 8;
+    size_t end = count;
+    for (;;) {
+        size_t counts[256] = {0};
+        for (size_t i = 0; i < end; i++)
+            counts[(unsigned)((values[i] >> shift) & UINT64_C(255))]++;
+        unsigned bucket = 0;
+        while (rank >= counts[bucket]) {
+            rank -= counts[bucket];
+            bucket++;
+        }
+        if (shift == 0)
+            return (values[0] & ~UINT64_C(255)) | (uint64_t)bucket;
+        size_t write = 0;
+        for (size_t i = 0; i < end; i++) {
+            if (((values[i] >> shift) & UINT64_C(255)) == (uint64_t)bucket) {
+                uint64_t temporary = values[write];
+                values[write++] = values[i];
+                values[i] = temporary;
+            }
+        }
+        end = write;
+        if (end == 1)
+            return values[0];
+        shift -= 8;
+    }
 }
 
 static size_t percentile_index(size_t count, size_t percent)
@@ -76,26 +110,30 @@ int latency_summarize(const latency_store_t *store, latency_group_t group,
     if (summary->count == 0)
         return 0;
     /* count <= capacity, whose larger sample allocation was checked. */
-    uint64_t *sorted = malloc(summary->count * sizeof(uint64_t));
-    if (sorted == NULL)
+    uint64_t *values = malloc(summary->count * sizeof(uint64_t));
+    if (values == NULL)
         return -1;
     size_t next = 0;
     for (size_t i = 0; i < store->count; i++) {
         const latency_sample_t *sample = &store->samples[i];
         if (selected(sample, group)) {
             uint64_t ns = group == LATENCY_BACKEND ? sample->backend_ns : sample->access_ns;
-            sorted[next++] = ns;
+            if (next == 0 || ns < summary->min_ns)
+                summary->min_ns = ns;
+            if (next == 0 || ns > summary->max_ns)
+                summary->max_ns = ns;
+            values[next++] = ns;
             summary->sum_ns += (long double)ns;
         }
     }
-    qsort(sorted, summary->count, sizeof(*sorted), compare_ns);
     summary->mean_ns = summary->sum_ns / (long double)summary->count;
-    summary->min_ns = sorted[0];
-    summary->max_ns = sorted[summary->count - 1];
-    summary->p50_ns = sorted[percentile_index(summary->count, 50)];
-    summary->p95_ns = sorted[percentile_index(summary->count, 95)];
-    summary->p99_ns = sorted[percentile_index(summary->count, 99)];
-    free(sorted);
+    summary->p50_ns = select_rank(values, summary->count, percentile_index(summary->count, 50),
+                                  summary->min_ns, summary->max_ns);
+    summary->p95_ns = select_rank(values, summary->count, percentile_index(summary->count, 95),
+                                  summary->min_ns, summary->max_ns);
+    summary->p99_ns = select_rank(values, summary->count, percentile_index(summary->count, 99),
+                                  summary->min_ns, summary->max_ns);
+    free(values);
     return 0;
 }
 

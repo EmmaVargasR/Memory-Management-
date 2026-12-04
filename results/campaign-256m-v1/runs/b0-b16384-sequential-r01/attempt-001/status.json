@@ -1,0 +1,66 @@
+{
+  "command": [
+    "/usr/bin/time",
+    "-f",
+    "wall_seconds=%e\nmax_rss_kib=%M\nuser_seconds=%U\nsystem_seconds=%S\nexit_status=%x",
+    "-o",
+    "results/campaign-256m-v1/runs/b0-b16384-sequential-r01/attempt-001/resources.txt",
+    "/home/rasp/proyectos/Memory-Management-/build/client",
+    "--backend",
+    "synthetic",
+    "--baseline",
+    "b0",
+    "--pattern",
+    "sequential",
+    "--seed",
+    "42",
+    "--block-size",
+    "16384",
+    "--cache-size",
+    "268435456",
+    "--working-set",
+    "268435456",
+    "--accesses",
+    "67108864",
+    "--metrics",
+    "on"
+  ],
+  "environment_after": {
+    "boot_id": "08ae42f7-a839-4fd7-8a97-8355506064aa",
+    "governors": {
+      "policy0": "performance"
+    },
+    "hostname": "so-rasp",
+    "kernel": "6.18.39+rpt-rpi-v8",
+    "pswpin": 5,
+    "pswpout": 2113,
+    "temperature_c": 46.2,
+    "throttled_mask": 0,
+    "timestamp_utc": "2026-12-04T20:02:17.255345+00:00",
+    "wifi_power_save": "Power save: off"
+  },
+  "environment_before": {
+    "boot_id": "08ae42f7-a839-4fd7-8a97-8355506064aa",
+    "governors": {
+      "policy0": "performance"
+    },
+    "hostname": "so-rasp",
+    "kernel": "6.18.39+rpt-rpi-v8",
+    "pswpin": 0,
+    "pswpout": 0,
+    "temperature_c": 44.3,
+    "throttled_mask": 0,
+    "timestamp_utc": "2026-12-04T20:01:37.830604+00:00",
+    "wifi_power_save": "Power save: off"
+  },
+  "environment_errors": [
+    "system swap activity observed during the run"
+  ],
+  "finished_utc": "2026-12-04T20:02:17.256379+00:00",
+  "reason": "run failed or invalid environment: {'returncode': -15, 'wall_seconds': 39.408523119000165, 'environment_before': {'timestamp_utc': '2026-12-04T20:01:37.830604+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 44.3, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '08ae42f7-a839-4fd7-8a97-8355506064aa'}, 'environment_after': {'timestamp_utc': '2026-12-04T20:02:17.255345+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 46.2, 'throttled_mask': 0, 'pswpin': 5, 'pswpout': 2113, 'boot_id': '08ae42f7-a839-4fd7-8a97-8355506064aa'}, 'environment_errors': ['system swap activity observed during the run']}; see results/campaign-256m-v1/runs/b0-b16384-sequential-r01/attempt-001",
+  "returncode": -15,
+  "session": "sessions/attempt-003",
+  "started_utc": "2026-12-04T20:01:37.816715+00:00",
+  "status": "failed",
+  "wall_seconds": 39.408523119000165
+}
