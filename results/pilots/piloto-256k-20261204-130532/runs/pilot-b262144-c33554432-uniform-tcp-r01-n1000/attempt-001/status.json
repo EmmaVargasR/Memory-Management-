@@ -1,0 +1,69 @@
+{
+  "command": [
+    "/usr/bin/time",
+    "-f",
+    "wall_seconds=%e\nmax_rss_kib=%M\nuser_seconds=%U\nsystem_seconds=%S\nexit_status=%x",
+    "-o",
+    "results/pilots/piloto-256k-20261204-130532/runs/pilot-b262144-c33554432-uniform-tcp-r01-n1000/attempt-001/resources.txt",
+    "/home/rasp/proyectos/Memory-Management-/build/client",
+    "--backend",
+    "tcp",
+    "--baseline",
+    "none",
+    "--pattern",
+    "uniform",
+    "--seed",
+    "42",
+    "--block-size",
+    "262144",
+    "--cache-size",
+    "33554432",
+    "--working-set",
+    "268435456",
+    "--accesses",
+    "1000",
+    "--metrics",
+    "on",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18092",
+    "--latency-csv",
+    "results/pilots/piloto-256k-20261204-130532/runs/pilot-b262144-c33554432-uniform-tcp-r01-n1000/attempt-001/latencies.csv"
+  ],
+  "environment_after": {
+    "boot_id": "08ae42f7-a839-4fd7-8a97-8355506064aa",
+    "governors": {
+      "policy0": "performance"
+    },
+    "hostname": "so-rasp",
+    "kernel": "6.18.39+rpt-rpi-v8",
+    "pswpin": 0,
+    "pswpout": 0,
+    "temperature_c": 44.3,
+    "throttled_mask": 0,
+    "timestamp_utc": "2026-12-04T18:05:44.685702+00:00",
+    "wifi_power_save": "Power save: off"
+  },
+  "environment_before": {
+    "boot_id": "08ae42f7-a839-4fd7-8a97-8355506064aa",
+    "governors": {
+      "policy0": "performance"
+    },
+    "hostname": "so-rasp",
+    "kernel": "6.18.39+rpt-rpi-v8",
+    "pswpin": 0,
+    "pswpout": 0,
+    "temperature_c": 43.3,
+    "throttled_mask": 0,
+    "timestamp_utc": "2026-12-04T18:05:44.668257+00:00",
+    "wifi_power_save": "Power save: off"
+  },
+  "environment_errors": [],
+  "finished_utc": "2026-12-04T18:05:44.686275+00:00",
+  "reason": "client/time failed with exit 1; see stderr.txt",
+  "returncode": 1,
+  "started_utc": "2026-12-04T18:05:44.650704+00:00",
+  "status": "failed",
+  "wall_seconds": 0.0046458580000035
+}

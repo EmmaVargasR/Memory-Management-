@@ -1,0 +1,19 @@
+{
+  "git_head": "6f6773e24710a6a45c95a215493b95f5a5cdad36",
+  "identity": {
+    "client_sha256": "b9f8509161e530290438bc3343108dbdf7b9bb4d48889e0fa60ff9484c1b124a",
+    "dataset_sha256": {
+      "build/data/dataset-256m.bin": "e74b733aab68cac88359c276fa9b22abd29f1cbe86597829185009b8035c1635"
+    },
+    "dependency_sha256": {
+      "calibrate_zipf.py": "3198f2500ba258933c0e31469db833e8d8330b01ca86f84a5a88ec4316994860",
+      "generate_experiment_plan.py": "6a0fd225270f602a55af83677d341aa68e4666002719d7529d5f4a3653a8d744"
+    },
+    "plan_canonical_sha256": "9c9a395f3760722021fc5b6fc24e7a6b854ba59a58d9b3401586e456b6b5ebeb",
+    "plan_sha256": "ab9a7ce5a2dabc879e2f8051439db969ee5befdc9733407604c15302e2596efb",
+    "purpose": "pilot",
+    "runner_sha256": "733758c7ebee5979b45738491eadce964c98984e99a27da442c3bdcfa8c6b842",
+    "transport": "declared_ssh_with_session"
+  },
+  "python": "3.13.5"
+}

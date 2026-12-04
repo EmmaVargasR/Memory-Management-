@@ -232,3 +232,13 @@ sanitize: sanitize-zipf
 clean: clean-zipf
 clean-zipf:
 	rm -f build/zipf_probe build/zipf_probe_ubsan build/zipf_probe_sanitize
+
+.PHONY: test-plan
+test: test-plan
+test-plan:
+	python3 tests/test_experiment_plan.py
+
+.PHONY: test-batch
+test: test-batch
+test-batch:
+	python3 tests/test_batch_runner.py
