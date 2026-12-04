@@ -1,0 +1,14 @@
+{
+  "boot_id": "31a5dd0f-3c5e-4d7f-9295-9e8224fc09f1",
+  "governors": {
+    "policy0": "performance"
+  },
+  "hostname": "so-rasp",
+  "kernel": "6.18.39+rpt-rpi-v8",
+  "pswpin": 0,
+  "pswpout": 0,
+  "temperature_c": 40.9,
+  "throttled_mask": 0,
+  "timestamp_utc": "2026-12-04T20:39:05.662339+00:00",
+  "wifi_power_save": "Power save: off"
+}
