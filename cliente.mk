@@ -247,3 +247,8 @@ test-batch:
 test: test-final-plan
 test-final-plan:
 	python3 tests/test_final_plan.py
+
+.PHONY: test-campaign
+test: test-campaign
+test-campaign:
+	python3 tests/test_campaign.py
