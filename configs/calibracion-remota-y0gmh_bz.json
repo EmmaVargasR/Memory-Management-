@@ -1,0 +1,13 @@
+{
+  "schema": "calibracion-remota-v1",
+  "registrado_utc": "2026-12-04T15:43:37.807307+00:00",
+  "transporte": "ssh-con-sesion",
+  "puerto_local": 18092,
+  "bloque_calibracion_bytes": 8,
+  "muestras_latencia": 300,
+  "latencia_operacion_minima_media_ns": 2880773.823,
+  "latencia_operacion_minima_p95_ns": 6094166,
+  "ancho_banda_recibido_bits_s": 52061988.42625776,
+  "ancho_banda_recibido_bytes_s": 6507748.55328222,
+  "evidencias": "results/raw/calibracion-remota-y0gmh_bz"
+}

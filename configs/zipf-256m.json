@@ -1,0 +1,15 @@
+{
+  "expected_hot_access_fraction": 0.7999999999999998,
+  "hot_fraction_effective": 0.20000001788139343,
+  "hot_items": 6710887,
+  "items": 33554432,
+  "method": "euler-maclaurin-prefix4096-order8-bisection-v1",
+  "prng": "splitmix64-v1",
+  "rank_mapping": "rank-k-to-address-(k-1)*8",
+  "read_bytes": 8,
+  "sampler": "integral-envelope-v1",
+  "schema": "zipf-8020-v1",
+  "target_access_fraction": 0.8,
+  "theta": 0.8788183752679779,
+  "working_set_bytes": 268435456
+}
