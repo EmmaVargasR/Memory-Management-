@@ -1,0 +1,20 @@
+{
+  "campaign_dir": "results/campaign-256m-radix-v1",
+  "complete": 240,
+  "exit_code": 130,
+  "finished_utc": "2026-12-05T21:47:46.561016+00:00",
+  "hours_soft_budget": 2.0,
+  "initial_complete": 240,
+  "lot_minutes": 30,
+  "lots": [
+    {
+      "complete": 240,
+      "exit_code": 120,
+      "finished_utc": "2026-12-05T21:47:46.555379+00:00",
+      "new_complete": 0
+    }
+  ],
+  "started_utc": "2026-12-05T21:41:30.769054+00:00",
+  "status": "interrupted",
+  "supervisor_sha256": "2cd84a32a2dd998d38e6e20643c1f3173d833b83b4159fed68416832f4b6a21c"
+}

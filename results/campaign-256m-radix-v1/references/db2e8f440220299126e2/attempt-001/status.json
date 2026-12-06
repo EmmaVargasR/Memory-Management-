@@ -1,0 +1,39 @@
+{
+  "artifact_sha256": {
+    "environment.jsonl": "3244ca454aefffc70a0f8daa8329076c4ae6597eb5807633b66b1fc4ff1c0957",
+    "preflight.json": "3b86bc539f37d6daae0698226dede7baba8dc1f0654677d15104eab3ff4f49b4",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.txt": "a8bc78a8320262a913a99579382740a75e868ba74b2f416b4a02c9de1f3b5288"
+  },
+  "command": [
+    "/home/rasp/proyectos/Memory-Management-/build/client",
+    "--backend",
+    "synthetic",
+    "--baseline",
+    "none",
+    "--pattern",
+    "zipf",
+    "--seed",
+    "45",
+    "--block-size",
+    "4096",
+    "--cache-size",
+    "32768",
+    "--working-set",
+    "268435456",
+    "--accesses",
+    "65536",
+    "--metrics",
+    "off",
+    "--zipf-theta",
+    "0.8788183752679779"
+  ],
+  "finished_utc": "2026-12-06T00:04:02.840525+00:00",
+  "metrics": {
+    "checksum": "62883394",
+    "trace_hash": "5e8e9a02d67fe485"
+  },
+  "purpose": "synthetic_correctness_reference",
+  "started_utc": "2026-12-06T00:04:01.480711+00:00",
+  "status": "ok"
+}

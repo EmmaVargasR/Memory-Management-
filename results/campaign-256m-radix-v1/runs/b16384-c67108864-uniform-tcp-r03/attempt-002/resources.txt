@@ -1,0 +1,6 @@
+Command exited with non-zero status 1
+wall_seconds=350.78
+max_rss_kib=76552
+user_seconds=0.54
+system_seconds=2.06
+exit_status=1

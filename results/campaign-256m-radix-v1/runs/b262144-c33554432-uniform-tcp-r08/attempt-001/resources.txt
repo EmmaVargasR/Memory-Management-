@@ -1,0 +1,5 @@
+wall_seconds=150.02
+max_rss_kib=38660
+user_seconds=0.58
+system_seconds=1.20
+exit_status=0

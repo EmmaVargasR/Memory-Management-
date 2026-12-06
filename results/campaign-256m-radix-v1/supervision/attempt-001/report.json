@@ -1,0 +1,80 @@
+{
+  "campaign_dir": "results/campaign-256m-radix-v1",
+  "complete": 240,
+  "exit_code": 1,
+  "finished_utc": "2026-12-05T21:36:44.792933+00:00",
+  "hours_soft_budget": 6.0,
+  "initial_complete": 37,
+  "lot_minutes": 30,
+  "lots": [
+    {
+      "complete": 61,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T16:15:34.208627+00:00",
+      "new_complete": 24
+    },
+    {
+      "complete": 84,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T16:46:31.698558+00:00",
+      "new_complete": 23
+    },
+    {
+      "complete": 105,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T17:18:53.773106+00:00",
+      "new_complete": 21
+    },
+    {
+      "complete": 130,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T17:49:58.912008+00:00",
+      "new_complete": 25
+    },
+    {
+      "complete": 152,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T18:21:05.320789+00:00",
+      "new_complete": 22
+    },
+    {
+      "complete": 175,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T19:02:10.559618+00:00",
+      "new_complete": 23
+    },
+    {
+      "complete": 194,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T19:42:38.619478+00:00",
+      "new_complete": 19
+    },
+    {
+      "complete": 206,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T20:17:08.260553+00:00",
+      "new_complete": 12
+    },
+    {
+      "complete": 222,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T20:55:13.926984+00:00",
+      "new_complete": 16
+    },
+    {
+      "complete": 238,
+      "exit_code": 0,
+      "finished_utc": "2026-12-05T21:27:48.108001+00:00",
+      "new_complete": 16
+    },
+    {
+      "complete": 240,
+      "exit_code": 1,
+      "finished_utc": "2026-12-05T21:36:44.787230+00:00",
+      "new_complete": 2
+    }
+  ],
+  "started_utc": "2026-12-05T15:38:23.069713+00:00",
+  "status": "worker_failed",
+  "supervisor_sha256": "2cd84a32a2dd998d38e6e20643c1f3173d833b83b4159fed68416832f4b6a21c"
+}

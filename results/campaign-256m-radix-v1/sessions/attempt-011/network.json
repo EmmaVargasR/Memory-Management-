@@ -1,0 +1,10 @@
+{
+  "iperf_local_port": 18094,
+  "ping_host": "172.20.9.55",
+  "ping_rtt_mean_ns": 4563000.0,
+  "received_bits_s": 68891828.99424237,
+  "received_bytes_s": 8611478.624280296,
+  "timestamp_utc": "2026-12-05T17:50:23.199552+00:00",
+  "transport": "ssh-with-session-declared",
+  "warning": "ping is ICMP to the published host; bandwidth includes SSH. Not pure application RTT."
+}

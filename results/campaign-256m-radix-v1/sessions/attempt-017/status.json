@@ -1,0 +1,21 @@
+{
+  "artifact_sha256": {
+    "environment.json": "514e6e4447029c7a03bbe0b33846122227acd352c092580ccc487c76958c4c92",
+    "iperf/environment.jsonl": "7a5920a988084ca0e4cdcff84bc2d055ccb815d489391893965b8ce86f3f7b57",
+    "iperf/preflight.json": "9202d30f33c32823b41dda3ee0aef9b2d0e5d3ec054b1b977880c395a8342f59",
+    "iperf/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iperf/stdout.txt": "c369267ecaf7413015b1c6fe157cff4e29526f1900eb824b54087875d0cf0ef0",
+    "network.json": "87982944a4d738419e7a996efdcdd40b106f81165fd36f265d805602a1be6a96",
+    "ping/environment.jsonl": "023d7ab051420c54451510c215c54f3d8c5291e09ea11112659e70853de595c2",
+    "ping/preflight.json": "0f3c3493aac31155cfbc14d5a8b906cbf78fd66ea6e017c2e4455ea0307e7e7d",
+    "ping/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ping/stdout.txt": "f91d4942c018844d85283f1857c7ee1daa330e38f9c321b9c1b48370f251714e"
+  },
+  "finished_utc": "2026-12-05T21:36:44.719067+00:00",
+  "max_minutes_soft_start_limit": 10,
+  "max_runs": 840,
+  "reason": "run failed or invalid environment: {'returncode': 1, 'wall_seconds': 161.03220703700208, 'environment_before': {'timestamp_utc': '2026-12-05T21:34:03.458595+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 45.7, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '984b9a9e-b326-46dc-8067-2ce06842294b'}, 'environment_after': {'timestamp_utc': '2026-12-05T21:36:44.503562+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 42.3, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '984b9a9e-b326-46dc-8067-2ce06842294b'}, 'environment_errors': []}; see results/campaign-256m-radix-v1/runs/b16384-c67108864-uniform-tcp-r03/attempt-001",
+  "started_utc": "2026-12-05T21:27:51.407521+00:00",
+  "status": "failed",
+  "timeout_per_process": 1800
+}
