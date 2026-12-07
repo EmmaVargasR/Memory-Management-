@@ -1,0 +1,68 @@
+{
+  "command": [
+    "/usr/bin/time",
+    "-f",
+    "wall_seconds=%e\nmax_rss_kib=%M\nuser_seconds=%U\nsystem_seconds=%S\nexit_status=%x",
+    "-o",
+    "results/campaign-256m-radix-v1/runs/b4096-c67108864-sequential-tcp-r06/attempt-001/resources.txt",
+    "/home/rasp/proyectos/Memory-Management-/build/client",
+    "--backend",
+    "tcp",
+    "--baseline",
+    "none",
+    "--pattern",
+    "sequential",
+    "--seed",
+    "47",
+    "--block-size",
+    "4096",
+    "--cache-size",
+    "67108864",
+    "--working-set",
+    "268435456",
+    "--accesses",
+    "67108864",
+    "--metrics",
+    "on",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18101"
+  ],
+  "environment_after": {
+    "boot_id": "858e447e-efaa-451c-a0a3-7520facc39f2",
+    "governors": {
+      "policy0": "performance"
+    },
+    "hostname": "so-rasp",
+    "kernel": "6.18.39+rpt-rpi-v8",
+    "pswpin": 0,
+    "pswpout": 0,
+    "temperature_c": 40.9,
+    "throttled_mask": 0,
+    "timestamp_utc": "2026-12-06T18:39:45.085633+00:00",
+    "wifi_power_save": "Power save: off"
+  },
+  "environment_before": {
+    "boot_id": "858e447e-efaa-451c-a0a3-7520facc39f2",
+    "governors": {
+      "policy0": "performance"
+    },
+    "hostname": "so-rasp",
+    "kernel": "6.18.39+rpt-rpi-v8",
+    "pswpin": 0,
+    "pswpout": 0,
+    "temperature_c": 40.4,
+    "throttled_mask": 0,
+    "timestamp_utc": "2026-12-06T18:38:00.615170+00:00",
+    "wifi_power_save": "Power save: off"
+  },
+  "environment_errors": [],
+  "finished_utc": "2026-12-06T18:39:45.086282+00:00",
+  "reason": "run failed or invalid environment: {'returncode': 1, 'wall_seconds': 104.4553203530013, 'environment_before': {'timestamp_utc': '2026-12-06T18:38:00.615170+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 40.4, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '858e447e-efaa-451c-a0a3-7520facc39f2'}, 'environment_after': {'timestamp_utc': '2026-12-06T18:39:45.085633+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 40.9, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '858e447e-efaa-451c-a0a3-7520facc39f2'}, 'environment_errors': []}; see results/campaign-256m-radix-v1/runs/b4096-c67108864-sequential-tcp-r06/attempt-001",
+  "returncode": 1,
+  "session": "sessions/attempt-029",
+  "started_utc": "2026-12-06T18:38:00.596778+00:00",
+  "status": "failed",
+  "wall_seconds": 104.4553203530013
+}

@@ -1,0 +1,56 @@
+{
+  "campaign_dir": "results/campaign-256m-radix-v1",
+  "complete": 420,
+  "exit_code": 1,
+  "finished_utc": "2026-12-06T18:39:45.488504+00:00",
+  "hours_soft_budget": 6.0,
+  "initial_complete": 316,
+  "lot_minutes": 30,
+  "lots": [
+    {
+      "complete": 334,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T15:30:31.322139+00:00",
+      "new_complete": 18
+    },
+    {
+      "complete": 349,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T16:01:50.085087+00:00",
+      "new_complete": 15
+    },
+    {
+      "complete": 364,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T16:34:59.311237+00:00",
+      "new_complete": 15
+    },
+    {
+      "complete": 389,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T17:07:01.539903+00:00",
+      "new_complete": 25
+    },
+    {
+      "complete": 401,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T17:42:53.882905+00:00",
+      "new_complete": 12
+    },
+    {
+      "complete": 411,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T18:17:45.818935+00:00",
+      "new_complete": 10
+    },
+    {
+      "complete": 420,
+      "exit_code": 1,
+      "finished_utc": "2026-12-06T18:39:45.482281+00:00",
+      "new_complete": 9
+    }
+  ],
+  "started_utc": "2026-12-06T14:56:09.810453+00:00",
+  "status": "worker_failed",
+  "supervisor_sha256": "2cd84a32a2dd998d38e6e20643c1f3173d833b83b4159fed68416832f4b6a21c"
+}

@@ -1,0 +1,32 @@
+{
+  "campaign_dir": "results/campaign-256m-radix-v1",
+  "complete": 453,
+  "exit_code": 1,
+  "finished_utc": "2026-12-06T20:30:34.713240+00:00",
+  "hours_soft_budget": 2.0,
+  "initial_complete": 420,
+  "lot_minutes": 30,
+  "lots": [
+    {
+      "complete": 426,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T19:29:17.190218+00:00",
+      "new_complete": 6
+    },
+    {
+      "complete": 436,
+      "exit_code": 0,
+      "finished_utc": "2026-12-06T20:01:19.115384+00:00",
+      "new_complete": 10
+    },
+    {
+      "complete": 453,
+      "exit_code": 1,
+      "finished_utc": "2026-12-06T20:30:34.701480+00:00",
+      "new_complete": 17
+    }
+  ],
+  "started_utc": "2026-12-06T18:54:05.871587+00:00",
+  "status": "worker_failed",
+  "supervisor_sha256": "2cd84a32a2dd998d38e6e20643c1f3173d833b83b4159fed68416832f4b6a21c"
+}

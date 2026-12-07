@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": {
+    "environment.json": "62e10f8d76d4c10379510b52e0ddc43ebafd81c4e5afe6bd45d290b0061a468b",
+    "iperf/environment.jsonl": "3da10bf3b82f614714c35a8bb9fbbb78a0c257c3fd8ba92c243a68ebf6082581",
+    "iperf/preflight.json": "a603cdcd62f4460b7547fa1d482c0c4edf4ec4c59d13a18b0fa6dcbf62b2be94",
+    "iperf/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iperf/stdout.txt": "9cbf9e447dfc90b166bab82923c6cedcf6f9372b3a7b518085dbfb45b4aa838f",
+    "network.json": "4619e3def9edd4079e92e97e6c7e4386bd322e8eed01edba8cf2f80bc0358c65",
+    "ping/environment.jsonl": "817fc456c429d333756d8d86925fad381652ad3d5398241c2927387b2278035b",
+    "ping/preflight.json": "e4cc998c04ad19a5fb29d5042ed3e31a4e653accf77a95041d83ff6b40bc8b64",
+    "ping/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ping/stdout.txt": "6a22ad47d14eb1b0d18a0a0986d204cdbbf599ba1799d82d9f3bf98ad1c3862e"
+  },
+  "finished_utc": "2026-12-06T19:29:17.103813+00:00",
+  "max_minutes_soft_start_limit": 30,
+  "max_runs": 840,
+  "new_runs": 6,
+  "started_utc": "2026-12-06T18:54:09.667531+00:00",
+  "status": "ok",
+  "timeout_per_process": 1800,
+  "total_complete": 426
+}

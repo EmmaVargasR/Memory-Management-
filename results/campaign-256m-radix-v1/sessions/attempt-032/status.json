@@ -1,0 +1,21 @@
+{
+  "artifact_sha256": {
+    "environment.json": "dc3e5ccb286cdaa47103f3bfc6b5d2550b3e93626debb7ce32e23f4a3dcbd36b",
+    "iperf/environment.jsonl": "c6a09c1caa32898cffb67dc5244323f2490aa9af6e0bb2e9ec70c849728a0285",
+    "iperf/preflight.json": "004649650a26ded113f4c8f8b05869072161426b33e379b54c3b826a140bfb2d",
+    "iperf/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iperf/stdout.txt": "0745bf181cbde23bd74625bd857ccfa3e60a975bb2f94806527c38e63389e165",
+    "network.json": "e54692876c3f6f99c458711322db27356d4043f63ca2142c2a1f946a15ebaf7f",
+    "ping/environment.jsonl": "c6bba3ebae649c1c5c2a50d0ccff6ad5285b8d46338f877d1c7cf60ef6e1d8e2",
+    "ping/preflight.json": "1034061d0abc42636bc67f28c8d300f6f4701e9ba6b83dac6f9accbd451cc955",
+    "ping/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ping/stdout.txt": "e4e997a1fecf097c7945154e9a2ed77cd99319001a5855a1a80b88ea861b52d1"
+  },
+  "finished_utc": "2026-12-06T20:30:34.576320+00:00",
+  "max_minutes_soft_start_limit": 30,
+  "max_runs": 840,
+  "reason": "run failed or invalid environment: {'returncode': -15, 'wall_seconds': 21.230111733999365, 'environment_before': {'timestamp_utc': '2026-12-06T20:30:12.896701+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 39.9, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '858e447e-efaa-451c-a0a3-7520facc39f2'}, 'environment_after': {'timestamp_utc': '2026-12-06T20:30:34.145132+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 43.3, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 19, 'boot_id': '858e447e-efaa-451c-a0a3-7520facc39f2'}, 'environment_errors': ['system swap activity observed during the run']}; see results/campaign-256m-radix-v1/runs/b0-b16384-sequential-r10/attempt-001",
+  "started_utc": "2026-12-06T20:01:22.960511+00:00",
+  "status": "failed",
+  "timeout_per_process": 1800
+}

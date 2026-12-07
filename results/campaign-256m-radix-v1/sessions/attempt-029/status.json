@@ -1,0 +1,21 @@
+{
+  "artifact_sha256": {
+    "environment.json": "8ca057e7bc2654123433af7c7c01b7d3ff393e7dd3c55113080858e1d37f48b5",
+    "iperf/environment.jsonl": "72e328d203efe261f5e86ee733ed7ac2d7af3028221918196e9598f49b445e7f",
+    "iperf/preflight.json": "4cb20543fab1d6d5869fa6f0c16e3d18c1e56b7d2a735d0a9da4320bfbd2c4ed",
+    "iperf/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iperf/stdout.txt": "5dffd497cdd2b84b52f72ed75b5648d809c3b5ac453a64d137a28b4fd0088c78",
+    "network.json": "da195260ce549a2a69cc40c2cf55245ec4da9fb8c15815ea41d8756eaa2025f8",
+    "ping/environment.jsonl": "2bad1e797832a1548567ef5dcc6ce0d4b8e3a068ab0346ea0242decdf80fa3de",
+    "ping/preflight.json": "c8e582d1905ede29abe1dfaa9e3e9a98e1b2ec384eaee503f75f39cde507fbb7",
+    "ping/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ping/stdout.txt": "5a0284efe47adbf9f3e48bfe3883cd8986b8d08e724ef0707dc91847ee0c725c"
+  },
+  "finished_utc": "2026-12-06T18:39:45.394985+00:00",
+  "max_minutes_soft_start_limit": 30,
+  "max_runs": 840,
+  "reason": "run failed or invalid environment: {'returncode': 1, 'wall_seconds': 104.4553203530013, 'environment_before': {'timestamp_utc': '2026-12-06T18:38:00.615170+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 40.4, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '858e447e-efaa-451c-a0a3-7520facc39f2'}, 'environment_after': {'timestamp_utc': '2026-12-06T18:39:45.085633+00:00', 'hostname': 'so-rasp', 'kernel': '6.18.39+rpt-rpi-v8', 'governors': {'policy0': 'performance'}, 'wifi_power_save': 'Power save: off', 'temperature_c': 40.9, 'throttled_mask': 0, 'pswpin': 0, 'pswpout': 0, 'boot_id': '858e447e-efaa-451c-a0a3-7520facc39f2'}, 'environment_errors': []}; see results/campaign-256m-radix-v1/runs/b4096-c67108864-sequential-tcp-r06/attempt-001",
+  "started_utc": "2026-12-06T18:17:49.606232+00:00",
+  "status": "failed",
+  "timeout_per_process": 1800
+}

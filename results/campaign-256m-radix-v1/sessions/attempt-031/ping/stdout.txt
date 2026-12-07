@@ -1,0 +1,15 @@
+PING 172.20.9.55 (172.20.9.55) 56(84) bytes of data.
+64 bytes from 172.20.9.55: icmp_seq=1 ttl=63 time=5.11 ms
+64 bytes from 172.20.9.55: icmp_seq=2 ttl=63 time=46.1 ms
+64 bytes from 172.20.9.55: icmp_seq=3 ttl=63 time=4.81 ms
+64 bytes from 172.20.9.55: icmp_seq=4 ttl=63 time=15.2 ms
+64 bytes from 172.20.9.55: icmp_seq=5 ttl=63 time=5.10 ms
+64 bytes from 172.20.9.55: icmp_seq=6 ttl=63 time=4.31 ms
+64 bytes from 172.20.9.55: icmp_seq=7 ttl=63 time=5.02 ms
+64 bytes from 172.20.9.55: icmp_seq=8 ttl=63 time=5.49 ms
+64 bytes from 172.20.9.55: icmp_seq=9 ttl=63 time=5.06 ms
+64 bytes from 172.20.9.55: icmp_seq=10 ttl=63 time=4.98 ms
+
+--- 172.20.9.55 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 4.309/10.119/46.110/12.381 ms
