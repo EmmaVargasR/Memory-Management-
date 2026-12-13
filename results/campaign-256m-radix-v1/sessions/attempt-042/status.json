@@ -1,0 +1,28 @@
+{
+  "artifact_sha256": {
+    "environment.json": "f492e397fd048efb3cfa39a85bef1198a912d331359a40e268ef73b9ebc61a35",
+    "iperf/environment.jsonl": "5371ffecd321391faa98c6f19b5a4002aad73e918c12807d1e07d433b122518f",
+    "iperf/preflight.json": "b06ee409f2f8cc267c5c8a653e24bace29ee62b14280c9eb569039a0848f622d",
+    "iperf/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "iperf/stdout.txt": "2bcfbc2f2704dc3c62aeae1b6c2a11cc7188d8f74628dc3b5a69716dafa21cab",
+    "network.json": "8a9498bd8e5597d36f6d81dc674c62963785aaf87cbe57c010b1823354133024",
+    "ping/environment.jsonl": "e40cd136c139530e79492a03eb958264238221ec5fd3e31de203f9cda41ef2da",
+    "ping/preflight.json": "fc6386cd7e91787abb81a84b288199dfa3ff54b0113e22e2f8da1515d1d1c186",
+    "ping/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ping/stdout.txt": "f3c89d2566f23011ea468492b694c07e0576270e19d254573e89d933992319bc"
+  },
+  "max_minutes_soft_start_limit": 30,
+  "max_runs": 840,
+  "reason": "Prior-boot attempt recovered after confirming no active workers.",
+  "recovered_utc": "2026-12-12T14:02:11.820912+00:00",
+  "recovery": {
+    "audit": "recovery/20261212T140211Z-a579ab15/report.json",
+    "current_boot_id": "1411e35a-cb97-4a7d-b522-de58a785bd44",
+    "original_backup": "recovery/20261212T140211Z-a579ab15/session-original.json",
+    "original_sha256": "bacdc7f1341475b5692408cf80180585872b80b2d77664b55fbb8952e5a6d727",
+    "previous_boot_id": "fff1cd1a-d96a-4d2f-b53c-6911f21c950b"
+  },
+  "started_utc": "2026-12-10T14:07:15.372571+00:00",
+  "status": "interrupted",
+  "timeout_per_process": 1800
+}

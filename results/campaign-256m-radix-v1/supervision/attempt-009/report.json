@@ -1,0 +1,80 @@
+{
+  "campaign_dir": "results/campaign-256m-radix-v1",
+  "complete": 742,
+  "exit_code": 0,
+  "finished_utc": "2026-12-12T20:11:09.227615+00:00",
+  "hours_soft_budget": 6.0,
+  "initial_complete": 561,
+  "lot_minutes": 30,
+  "lots": [
+    {
+      "complete": 578,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T14:36:02.531151+00:00",
+      "new_complete": 17
+    },
+    {
+      "complete": 594,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T15:07:34.912307+00:00",
+      "new_complete": 16
+    },
+    {
+      "complete": 612,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T15:38:09.990783+00:00",
+      "new_complete": 18
+    },
+    {
+      "complete": 622,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T16:11:58.938371+00:00",
+      "new_complete": 10
+    },
+    {
+      "complete": 636,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T16:48:28.891038+00:00",
+      "new_complete": 14
+    },
+    {
+      "complete": 654,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T17:21:42.331527+00:00",
+      "new_complete": 18
+    },
+    {
+      "complete": 673,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T17:54:12.972201+00:00",
+      "new_complete": 19
+    },
+    {
+      "complete": 687,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T18:25:32.097895+00:00",
+      "new_complete": 14
+    },
+    {
+      "complete": 709,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T18:58:29.622442+00:00",
+      "new_complete": 22
+    },
+    {
+      "complete": 722,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T19:35:20.433135+00:00",
+      "new_complete": 13
+    },
+    {
+      "complete": 742,
+      "exit_code": 0,
+      "finished_utc": "2026-12-12T20:11:09.221606+00:00",
+      "new_complete": 20
+    }
+  ],
+  "started_utc": "2026-12-12T14:05:15.133967+00:00",
+  "status": "budget_finished",
+  "supervisor_sha256": "2cd84a32a2dd998d38e6e20643c1f3173d833b83b4159fed68416832f4b6a21c"
+}

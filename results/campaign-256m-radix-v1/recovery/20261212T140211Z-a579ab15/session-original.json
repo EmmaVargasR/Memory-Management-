@@ -1,0 +1,7 @@
+{
+  "max_minutes_soft_start_limit": 30,
+  "max_runs": 840,
+  "started_utc": "2026-12-10T14:07:15.372571+00:00",
+  "status": "running",
+  "timeout_per_process": 1800
+}
