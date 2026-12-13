@@ -1,0 +1,20 @@
+{
+  "alpha_ns": 478335.84042885574,
+  "beta_ns_per_byte": 23.360724985881713,
+  "calibration_fit_mape_percent_NOT_validation": 3.0064984365925436,
+  "effective_bandwidth_bytes_s": 42806890.6510547,
+  "equation": "backend_mean_ns = alpha_ns + beta_ns_per_byte * block_bytes",
+  "interpretation": "effective fixed read cost plus transfer; no mechanical seek interpretation",
+  "nonnegative_fixed_cost_and_positive_slope": true,
+  "observations": 20,
+  "predictions_ns_by_block": {
+    "16384": 861077.9585975418,
+    "262144": 6602209.731127832,
+    "4096": 574021.3699710272,
+    "65536": 2009304.3131035997
+  },
+  "r_squared_on_calibration": 0.999576664142792,
+  "schema": "sd-read-model-v1",
+  "warning": "Evaluate against held-out campaign; in-sample fit error does not prove MAPE <=15%.",
+  "weighting": "one equal weight per calibration-run mean; no main-campaign timings used"
+}
